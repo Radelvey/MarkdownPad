@@ -1,0 +1,60 @@
+{
+  "fill" : {
+    "solid" : "extended-srgb:0.00000,0.53333,1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "Screenshot 2026-11-18 at 10.13.27 2.png",
+          "name" : "Screenshot 2026-11-18 at 10.13.27 2",
+          "position" : {
+            "scale" : 2,
+            "translation-in-points" : [
+              1.510013349077667,
+              -321.3840492175119
+            ]
+          }
+        },
+        {
+          "image-name" : "Screenshot 2026-11-18 at 10.01.05 2.png",
+          "name" : "Screenshot 2026-11-18 at 10.01.05 2",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              11.255013349077672,
+              32.5
+            ]
+          }
+        },
+        {
+          "image-name" : "Screenshot 2026-11-18 at 10.17.12.png",
+          "name" : "Screenshot 2026-11-18 at 10.17.12",
+          "position" : {
+            "scale" : 0.74,
+            "translation-in-points" : [
+              -374.42498665092234,
+              -369.5140492175119
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.6
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : [
+      "macOS"
+    ]
+  }
+}
