@@ -1,0 +1,12 @@
+/* 示例：Typora 格式的主题（用 “主题 > 导入 Typora 主题…” 导入试试） */
+:root { --bg-color: #1e1e2e; --text-color: #cdd6f4; }
+html, body { background: #1e1e2e; color: #cdd6f4; }
+#write { max-width: 760px; font-family: "Georgia", "Songti SC", serif; line-height: 1.9; color: #cdd6f4; }
+#write h1 { color: #f38ba8; border-bottom: 1px solid #45475a; }
+#write h2 { color: #fab387; }
+#write h3 { color: #f9e2af; }
+#write a { color: #89b4fa; }
+#write blockquote { border-left: 4px solid #cba6f7; color: #a6adc8; }
+#write code { background: #313244; color: #f5c2e7; }
+.md-fences { background: #181825; border: 1px solid #313244; }
+#write table th { background: #313244; }
